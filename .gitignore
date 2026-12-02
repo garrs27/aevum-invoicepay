@@ -1,0 +1,7 @@
+# secrets & build output — never commit these
+.env
+*.key
+deployer-key.txt
+out/
+cache/
+broadcast/
